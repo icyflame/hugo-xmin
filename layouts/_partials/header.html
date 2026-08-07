@@ -7,6 +7,11 @@
     <link rel="stylesheet" href="{{ "css/style.css" | relURL }}" />
     <link rel="stylesheet" href="{{ "css/fonts.css" | relURL }}" />
     {{ partial "head_custom.html" . }}
+
+	{{ if .IsHome }}
+	<!-- RSS -->
+	<link rel="alternate" type="application/rss+xml" title="RSS" href="/note/index.xml">
+	{{ end }}
   </head>
 
   <body>
